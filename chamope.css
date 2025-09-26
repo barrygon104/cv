@@ -1,0 +1,127 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef2f6;
+    /* Azul claro muy suave */
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    color: #2193b0;
+background-color: #2193b0;}
+/* Encabezado (Hero Section) */
+.hero {
+    background: linear-gradient to bottom, #6dd5ed, #2193b0);
+    /* Degradado azul */
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    opacity: 0.9;
+}
+
+/* Contenedor del Portafolio */
+.portfolio-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.portfolio-container h2 {
+    font-size: 2.5em;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+    /* Para que la línea debajo se ajuste al texto */
+}
+
+.portfolio-container h2::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background-color: #2193b0;
+    left: 20%;
+    bottom: -10px;
+    border-radius: 5px;
+}
+
+/* Grid de Botones (Proyectos) */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    /* 2 columnas en pantallas medianas, 1 en pequeñas */
+    gap: 30px;
+    /* Espacio entre los botones */
+    margin-top: 50px;
+}
+
+.portfolio-button {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2em;
+    font-weight: bold;
+    display: flex;
+    /* Para centrar contenido y alinear icono */
+    flex-direction: column;
+    /* Icono arriba, texto abajo */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-button:hover {
+    transform: translateY(-8px);
+    /* Efecto de "levantar" */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    color: #2193b0;
+    /* Color al pasar el ratón */
+}
+
+.button-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: #6dd5ed;
+    /* Color del icono */
+    transition: color 0.3s ease;
+}
+
+.portfolio-button:hover .button-icon {
+    color: #2193b0;
+    /* Cambiar color del icono al pasar el ratón */
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #2c3e50;
+    /* Azul oscuro */
+    color: white;
+    margin-top: 60px;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 5px 0;
+}

@@ -1,0 +1,182 @@
+/* Estilos Generales del Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Fuente moderna y legible */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Centra verticalmente */
+    align-items: center;
+    /* Centra horizontalmente */
+    min-height: 100vh;
+    /* Ocupa al menos toda la altura de la ventana */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    /* Degradado suave de fondo */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Contenedor de la Tarjeta (Card) */
+.card-container {
+    background-color: white;
+    border-radius: 15px;
+    /* Bordes más suaves */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Sombra más pronunciada */
+    padding: 40px;
+    max-width: 600px;
+    /* Ancho máximo de la tarjeta */
+    text-align: center;
+    margin: 20px;
+    /* Margen para pantallas pequeñas */
+    animation: fadeIn 1s ease-out;
+    /* Animación de aparición */
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Encabezado del Perfil (dentro de la tarjeta) */
+.profile-header {
+    margin-bottom: 30px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* Foto circular */
+    object-fit: cover;
+    /* Asegura que la imagen no se distorsione */
+    border: 5px solid #6dd5ed;
+    /* Borde alrededor de la foto */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.profile-header h1 {
+    font-size: 2.8em;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+.profile-header .subtitle {
+    font-size: 1.2em;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+/* Contenido del Perfil (texto) */
+.profile-content p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Grupo de Botones */
+.button-group {
+    margin-top: 40px;
+    display: flex;
+    /* Para poner los botones en fila */
+    justify-content: center;
+    /* Centra los botones */
+    gap: 20px;
+    /* Espacio entre los botones */
+    flex-wrap: wrap;
+    /* Permite que los botones se envuelvan en pantallas pequeñas */
+}
+
+.button {
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    /* Botones más redondeados (píldora) */
+    transition: all 0.3s ease;
+    /* Transiciones suaves */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.button-primary {
+    background-color: #3498db;
+    /* Azul vibrante */
+    color: white;
+    border: 2px solid #3498db;
+}
+
+.button-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+    transform: translateY(-3px);
+    /* Efecto sutil al pasar el ratón */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.button-secondary {
+    background-color: transparent;
+    /* Fondo transparente */
+    color: #3498db;
+    border: 2px solid #3498db;
+}
+
+.button-secondary:hover {
+    background-color: #3498db;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 600px) {
+    .card-container {
+        padding: 25px;
+        margin: 15px;
+    }
+
+    .profile-header h1 {
+        font-size: 2em;
+    }
+
+    .profile-header .subtitle {
+        font-size: 1em;
+    }
+
+    .profile-content p {
+        font-size: 0.95em;
+    }
+
+    .button-group {
+        flex-direction: column;
+        /* Botones apilados en móviles */
+        gap: 15px;
+    }
+
+    .button {
+        width: 80%;
+        /* Ancho completo para botones apilados */
+        margin: 0 auto;
+    }
+}

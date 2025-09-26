@@ -1,0 +1,375 @@
+retrochamo
+/* Estilos Generales */
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 2.0;
+    margin: 1.0;
+    padding: 0;
+    background-color: #f4f4f4;
+
+}
+
+.container {
+    /* Puedes usar un contenedor para centrar y limitar el ancho */
+    max-width: 10px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1,
+h2,
+h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.8em;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #3498db;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 1.3em;
+    color: #34495e;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    list-style: disc;
+    margin-left: 20px;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Header */
+header {
+    background-color: #3498db;
+    color: #fff;
+    padding: 75px 80px;
+    text-align: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    /* Para alinear la info y la foto si la hay */
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+header h1,
+header p {
+    color: #fff;
+    margin: 0;
+}
+
+.profile-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+
+}
+
+.profile-info {
+    text-align: center;
+}
+
+/* Main Content Sections */
+main {
+    padding: 90px;
+    border: 50px;
+    margin: 50px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.job-item,
+.education-item,
+.project-item {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.job-item:last-child,
+.education-item:last-child,
+.project-item:last-child {
+    border-bottom: none;
+}
+
+.date {
+    font-style: italic;
+    color: #777;
+    margin-bottom: 5px;
+    display: block;
+    /* Para que la fecha ocupe su propia línea */
+}
+
+/* Skills Section */
+.skill-category {
+    margin-bottom: 15px;
+}
+
+.skill-category p {
+    margin: 5px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2c3e50;
+    color: #fff;
+    font-size: 0.9em;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    margin-top: 20px;
+}/* retrochamo.css */
+
+/*
+  ================================================
+  1. Global Styles & Reset
+  ================================================
+*/
+
+* {
+    box-sizing: border-box; /* Ensures padding and border don't increase the element's total width/height */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* A clean, universal font */
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Light grey background */
+    color: #333; /* Dark text */
+    padding: 20px;
+}
+
+a {
+    color: #0056b3; /* Standard link blue */
+    text-decoration: none; /* Remove underline */
+}
+
+a:hover {
+    text-decoration: underline; /* Add underline on hover for clarity */
+}
+
+/*
+  ================================================
+  2. Main Layout Structure (Mobile First)
+  ================================================
+*/
+
+main {
+    max-width: 900px; /* Max width for the CV content */
+    margin: 0 auto; /* Center the content */
+    background-color: #ffffff; /* White background for the CV */
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    border-radius: 8px; /* Rounded corners */
+}
+
+/*
+  ================================================
+  3. Header & Profile Info
+  ================================================
+*/
+
+header {
+    display: flex;
+    flex-direction: column; /* Stack items vertically on small screens */
+    align-items: center; /* Center items */
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.profile-info {
+    order: 2; /* Profile info below the image on small screens */
+    margin-top: 15px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1em;
+    margin-bottom: 3px;
+    color: #666;
+}
+
+/* Image styling */
+main > div:first-of-type { /* Target the div containing the image */
+    order: 1;
+    display: flex; /* Use flex to center the image */
+    justify-content: center;
+}
+
+main img {
+    width: 150px; /* Set a specific size for mobile */
+    height: 200px;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border-radius: 50%; /* Make it circular */
+    border: 4px solid #3498db; /* Blue border */
+}
+
+/*
+  ================================================
+  4. Section Styles
+  ================================================
+*/
+
+section {
+    padding: 15px 0;
+    border-bottom: 1px dashed #ccc; /* Separator between sections */
+}
+
+section:last-of-type {
+    border-bottom: none; /* No line after the last section */
+}
+
+h2 {
+    font-size: 1.5em;
+    color: #3498db; /* Accent color for section titles */
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+.date {
+    font-style: italic;
+    color: #7f8c8d;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+/* Experience/Education/Project Item Styling */
+.job-item, .education-item, .project-item {
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.job-item h3, .education-item h3, .project-item h3 {
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 3px;
+}
+
+/*
+  ================================================
+  5. Skills Section
+  ================================================
+*/
+
+.skill-category {
+    margin-bottom: 10px;
+}
+
+.skill-category h3 {
+    font-size: 1em;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.skills p {
+    /* Basic list/flow of skills */
+    margin-left: 10px;
+    font-size: 0.95em;
+}
+
+/*
+  ================================================
+  6. Footer
+  ================================================
+*/
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+    border-top: 2px solid #ddd;
+    color: #7f8c8d;
+    font-size: 0.85em;
+}
+
+/*
+  ================================================
+  7. Media Query for Tablets and Desktops
+  ================================================
+*/
+
+@media (min-width: 600px) {
+    
+    /* Adjust main content padding */
+    main {
+        padding: 40px;
+    }
+
+    /* Header for larger screens */
+    header {
+        flex-direction: row; /* Layout side-by-side */
+        text-align: left;
+        align-items: flex-start; /* Align items to the top */
+        gap: 30px; /* Space between image and info */
+    }
+
+    main > div:first-of-type {
+        order: 1;
+        /* No need for justify-content: center; here */
+    }
+
+    .profile-info {
+        order: 2;
+        margin-top: 0;
+    }
+
+    main img {
+        width: 120px; /* Slightly smaller image on desktop */
+        height: 160px;
+    }
+
+    header h1 {
+        font-size: 2.5em; /* Slightly larger title */
+    }
+
+    /* Skills section layout for better desktop display */
+    .skills > div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .skill-category {
+        flex: 1 1 45%; /* Allows two columns to fit */
+    }
+}
